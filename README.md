@@ -1,4 +1,4 @@
-# Materiais das disciplinas — 2026/27
+# Materiais das disciplinas — 
 
 Os materiais estão organizados por disciplina. Seleciona **Abrir pasta** para consultar os ficheiros.
 
